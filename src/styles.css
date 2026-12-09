@@ -809,6 +809,9 @@ img {
   font-size: 0.85rem;
   font-weight: 600;
   text-decoration: none;
+  /* .overlays deja pasar los clics y solo los recupera en los <button>: este es un enlace. */
+  pointer-events: auto;
+  cursor: pointer;
   transition: transform 0.2s ease, background 0.2s ease;
 }
 
