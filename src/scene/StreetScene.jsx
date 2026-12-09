@@ -318,6 +318,15 @@ function SceneOverlays({ t, ready, reduced, busy, selected, delivered, menuOpen,
         </svg>
         D&oacute;nde estamos
       </button>
+
+      {/* El recorrido por dentro del obrador: otra web, se abre en la misma pestana. */}
+      <a className="ver-obrador" href="https://pizzeria-darte-obrador.pages.dev/">
+        <svg viewBox="0 0 24 24" aria-hidden focusable="false">
+          <path d="M3 21V9l9-6 9 6v12" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+          <path d="M9 21v-6h6v6" fill="none" stroke="currentColor" strokeWidth="1.7" strokeLinejoin="round" />
+        </svg>
+        Ver obrador
+      </a>
     </div>
   );
 }
