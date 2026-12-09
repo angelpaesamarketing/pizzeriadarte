@@ -12,7 +12,7 @@ import { MENU } from '../menu/menuData.js';
 export const SITIO = {
   // OJO: cambiar por el dominio definitivo cuando lo haya. Un subdominio de
   // pages.dev no acumula autoridad y Google lo trata como provisional.
-  url: 'https://pizzeriadarte.pages.dev',
+  url: 'https://pizzeriadarte24h.com',
 
   /**
    * Mientras no haya dominio propio, la web NO se indexa.
@@ -25,7 +25,7 @@ export const SITIO = {
    * Poner en `true` el mismo dia que el dominio apunte aqui. Es lo unico que
    * hay que tocar: de aqui salen robots.txt, el sitemap y la etiqueta robots.
    */
-  indexable: false,
+  indexable: true,
   nombre: "Pizzería D'Arte",
   titulo: "Pizzería D'Arte · Pizza 24 horas en Zaragoza",
   descripcion:
