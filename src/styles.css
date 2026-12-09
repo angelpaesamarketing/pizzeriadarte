@@ -791,6 +791,49 @@ img {
   outline: none;
 }
 
+/* Justo debajo de «Donde estamos»: lleva al recorrido por dentro del obrador. */
+.ver-obrador {
+  position: absolute;
+  top: calc(max(0.9rem, env(safe-area-inset-top)) + 52px);
+  right: max(0.9rem, env(safe-area-inset-right));
+  z-index: 5;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  min-height: 44px;
+  padding: 0.55rem 1rem 0.55rem 0.8rem;
+  border: 1px solid var(--ember);
+  border-radius: 999px;
+  background: var(--ember);
+  color: var(--ink);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.2s ease, background 0.2s ease;
+}
+
+/* En movil van en la misma fila, a cada lado, para no tapar el titular. */
+@media (max-width: 760px) {
+  .ver-obrador {
+    top: max(0.9rem, env(safe-area-inset-top));
+    right: auto;
+    left: max(0.9rem, env(safe-area-inset-left));
+  }
+}
+
+.ver-obrador svg {
+  width: 17px;
+  height: 17px;
+  flex: 0 0 auto;
+}
+
+.ver-obrador:hover,
+.ver-obrador:focus-visible {
+  transform: translateY(-1px);
+  background: #f0b65f;
+  outline: none;
+}
+
 .mapa-fondo {
   position: fixed;
   inset: 0;
